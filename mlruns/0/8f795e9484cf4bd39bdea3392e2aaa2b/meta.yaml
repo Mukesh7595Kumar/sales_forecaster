@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/hgfs/kilos/mukesh/sales_forecaster/mlruns/0/8f795e9484cf4bd39bdea3392e2aaa2b/artifacts
+end_time: 1758444424820
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 8f795e9484cf4bd39bdea3392e2aaa2b
+run_name: Prophet Training
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758444424210
+status: 3
+tags: []
+user_id: boss

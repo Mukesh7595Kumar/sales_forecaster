@@ -1,0 +1,22 @@
+artifact_path: file:///mnt/hgfs/kilos/mukesh/sales_forecaster/mlruns/0/models/m-aae549b310bc4929baf81d1cfbde0237/artifacts
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.2
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.core.Booster
+    model_format: xgb
+    xgb_version: 3.0.2
+mlflow_version: 3.4.0
+model_id: m-aae549b310bc4929baf81d1cfbde0237
+model_size_bytes: 377744
+model_uuid: m-aae549b310bc4929baf81d1cfbde0237
+prompts: null
+run_id: c0761dcf50c34d1485355d1544894e36
+utc_time_created: '2025-09-21 08:46:58.844942'

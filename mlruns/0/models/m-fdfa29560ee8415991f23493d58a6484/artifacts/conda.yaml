@@ -1,0 +1,9 @@
+channels:
+- conda-forge
+dependencies:
+- python=3.11.2
+- pip<=23.0.1
+- pip:
+  - mlflow==3.4.0
+  - prophet==1.1.7
+name: mlflow-env

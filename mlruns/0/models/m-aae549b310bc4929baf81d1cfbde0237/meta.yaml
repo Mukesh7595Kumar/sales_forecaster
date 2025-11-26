@@ -1,0 +1,10 @@
+artifact_location: file:///mnt/hgfs/kilos/mukesh/sales_forecaster/mlruns/0/models/m-aae549b310bc4929baf81d1cfbde0237/artifacts
+creation_timestamp: 1758444418725
+experiment_id: '0'
+last_updated_timestamp: 1758444424127
+model_id: m-aae549b310bc4929baf81d1cfbde0237
+model_type: null
+name: xgboost-model
+source_run_id: c0761dcf50c34d1485355d1544894e36
+status: 2
+status_message: null

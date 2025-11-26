@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/hgfs/kilos/mukesh/sales_forecaster/mlruns/0/c0761dcf50c34d1485355d1544894e36/artifacts
+end_time: 1758444424197
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c0761dcf50c34d1485355d1544894e36
+run_name: XGBoost Training
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758444418422
+status: 3
+tags: []
+user_id: boss

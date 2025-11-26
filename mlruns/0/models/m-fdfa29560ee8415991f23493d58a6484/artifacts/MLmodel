@@ -1,0 +1,21 @@
+artifact_path: file:///mnt/hgfs/kilos/mukesh/sales_forecaster/mlruns/0/models/m-fdfa29560ee8415991f23493d58a6484/artifacts
+flavors:
+  prophet:
+    code: null
+    data: model.pr
+    model_type: Prophet
+    prophet_version: 1.1.7
+  python_function:
+    data: model.pr
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.prophet
+    python_version: 3.11.2
+mlflow_version: 3.4.0
+model_id: m-fdfa29560ee8415991f23493d58a6484
+model_size_bytes: 155468
+model_uuid: m-fdfa29560ee8415991f23493d58a6484
+prompts: null
+run_id: 8f795e9484cf4bd39bdea3392e2aaa2b
+utc_time_created: '2025-09-21 08:47:04.663516'

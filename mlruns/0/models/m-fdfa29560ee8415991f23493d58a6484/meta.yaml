@@ -1,0 +1,10 @@
+artifact_location: file:///mnt/hgfs/kilos/mukesh/sales_forecaster/mlruns/0/models/m-fdfa29560ee8415991f23493d58a6484/artifacts
+creation_timestamp: 1758444424525
+experiment_id: '0'
+last_updated_timestamp: 1758444424793
+model_id: m-fdfa29560ee8415991f23493d58a6484
+model_type: null
+name: prophet-model
+source_run_id: 8f795e9484cf4bd39bdea3392e2aaa2b
+status: 2
+status_message: null
