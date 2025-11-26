@@ -1,0 +1,6 @@
+Business Value:
+
+* Optimizes Inventory: Forecasts daily sales to help prevent stock-outs and reduce overstocking.
+* Improves Planning: Enables better sales planning by predicting the impact of promotions and weather.
+* Data-Driven Decisions: Provides data-driven insights to make informed decisions about inventory management.
+* Automated ML Pipeline: Offers an end-to-end automated pipeline for continuous forecasting and model retraining.

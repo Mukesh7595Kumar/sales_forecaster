@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+xgboost
+prophet
+matplotlib
+mlflow
+psycopg2-binary
